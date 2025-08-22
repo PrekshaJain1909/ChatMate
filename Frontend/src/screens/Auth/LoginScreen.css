@@ -1,0 +1,306 @@
+/* Make root elements full screen */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Main container: full viewport, centered content */
+.login-container {
+  width: 100%;       /* not 100vw to avoid padding issues */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box; /* include padding in width calculation */
+}
+
+/* White card containing left and right panels */
+.login-content {
+  width: 100%;
+  max-width: 1100px;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: row;
+  flex-grow: 1;
+  box-sizing: border-box; /* include padding in width */
+}
+
+/* Left side branding panel */
+.left-panel {
+  flex: 1.2;
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  color: white;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  height: auto; /* remove fixed height */
+}
+
+/* Logo styling */
+.logo {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+}
+
+.logo-icon {
+  background: white;
+  color: #25d366;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 15px;
+  font-size: 1.8rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Welcome text */
+.welcome-text {
+  margin-bottom: 40px;
+}
+
+.welcome-text h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.welcome-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Features list */
+.features {
+  margin-top: 30px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.feature-icon {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 1.4rem;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 15px;
+}
+
+/* Right side login form panel */
+.right-panel {
+  flex: 1;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: auto; /* remove fixed height */
+}
+
+
+
+/* Login box */
+.login-box {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+/* Titles and text */
+.login-box h2 {
+  font-size: 2rem;
+  color: #1f2937;
+  margin-bottom: 12px;
+}
+
+.login-box > p {
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+/* Error message styling */
+.error-message {
+  color: #ef4444;
+  background-color: #fee2e2;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 0.95rem;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Input group */
+.input-group {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+/* Input label */
+.input-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+/* Inputs styling */
+.input-field {
+  width: 100%;
+  padding: 16px 20px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.input-field:focus {
+  border-color: #25d366;
+  box-shadow: 0 0 10px rgba(37, 214, 102, 0.3);
+}
+
+/* Password toggle */
+.password-toggle {
+  position: relative;
+}
+
+.toggle-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Remember me / Forgot password */
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.remember input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: #25d366;
+}
+
+/* Submit button */
+.login-button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  background-color: #d325bc;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.login-button:hover:not(:disabled) {
+  background-color:#bd16a7;
+}
+
+.login-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Register text */
+.register-text {
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.95rem;
+  margin-top: 10px;
+}
+
+.register-text span {
+  color: #d325bc;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.register-text span:hover {
+  text-decoration: underline;
+}
+/* Remove overflow-y on both panels */
+.left-panel, .right-panel {
+  flex: 1;
+  padding: 50px;
+  overflow-y: auto;  /* vertical scroll only */
+  overflow-x: hidden; /* prevent horizontal scroll */
+  box-sizing: border-box;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive: Tablets */
+@media (max-width: 992px) {
+  .login-content {
+    flex-direction: column;
+  }
+  .left-panel, .right-panel {
+    padding: 40px 30px;
+    border-radius: 20px;
+  }
+
+  .left-panel {
+    order: 2;
+    text-align: center;
+  }
+  .right-panel {
+    order: 1;
+  }
+}
+
+/* Responsive: Phones */
+@media (max-width: 576px) {
+  .login-container {
+    padding: 15px;
+  }
+  .left-panel, .right-panel {
+    padding: 25px 20px;
+  }
+  .welcome-text h1 {
+    font-size: 2rem;
+  }
+  .login-box h2 {
+    font-size: 1.7rem;
+  }
+}
